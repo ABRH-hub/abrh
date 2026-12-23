@@ -7,6 +7,7 @@
 <h3 align="center"><a href="https://www.abrh.app/en/">⬇ Download free</a> &nbsp;·&nbsp; <a href="https://apps.apple.com/app/id6840269661">iPhone</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@abrhapp">Tutorials</a> &nbsp;·&nbsp; <a href="../../issues/new/choose">Suggest a building</a></h3>
 
 <!-- VIDEO -->
+<p align="center"><a href="https://www.youtube.com/@abrhapp"><img src="images/abrh-tower.gif" alt="A tower modeled step by step in ABRH" width="860"></a></p>
 
 ## This repository is a building. Turn it around.
 
@@ -17403,7 +17404,9 @@ endfacet
 endsolid ABRH
 ```
 
-Drag to rotate, scroll to zoom. Every commit is a stage on site: piles, stone base, frame, slabs, glass, roof. **[Walk through the construction →](../../commits/main/building/tower.stl)**
+Drag to rotate, scroll to zoom. Every commit is a stage on site. Open one in 3D:
+
+**[Piles](../../blob/5d5ce71dddd6541d5e807f3ab86f1d4898fe8b41/building/tower.stl) → [Stone base](../../blob/a153d95855a1bafca96f9caba9b3f1b2855da83d/building/tower.stl) → [Frame](../../blob/17c6ce5181b9def959b34ab2cb77634e04315949/building/tower.stl) → [Slabs](../../blob/44393fc0b0663d8a805d4f780c90ffd4f85b4288/building/tower.stl) → [Glass](../../blob/b1f54407e1b8de0bba1d068223ad40605a432945/building/tower.stl) → [Roof](../../blob/f2f6ab8e62407be41316fec93bf3bfeca89d541b/building/tower.stl)**
 
 <sub>A simplified version of a tower modeled in ABRH.</sub>
 
@@ -17414,7 +17417,6 @@ Drag to rotate, scroll to zoom. Every commit is a stage on site: piles, stone ba
 <details><summary><b>The structure</b>, with a span test</summary><br><img src="images/structure.jpg" alt="Steel structure of the tower" width="860"></details>
 <details><summary><b>The plumbing</b>, inside the walls</summary><br><img src="images/plomberie.jpg" alt="Plumbing sheet of the tower" width="860"></details>
 <details><summary><b>The render</b>, under the real sun of the site</summary><br><img src="images/real-3.jpg" alt="Render of the stone base" width="860"></details>
-<details><summary><b>The whole build</b>, sped up</summary><br><img src="images/abrh-tower.gif" alt="A building modeled step by step in ABRH" width="860"></details>
 
 ## Good to know
 
