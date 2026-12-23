@@ -1,4 +1,4 @@
-<p align="center"><img src="images/abrh-logo.png" alt="ABRH" width="220"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="images/abrh-logo-dark.png"><img src="images/abrh-logo.png" alt="ABRH" width="220"></picture></p>
 
 <h2 align="center">Draw the building once.<br>The plans draw themselves.</h2>
 
